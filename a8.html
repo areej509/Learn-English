@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>ابدأ الآن</title>
+
+<style>
+:root{
+    --blue:#1E88E5;
+    --sky:#4FC3F7;
+    --dark:#111111;
+    --white:#FFFFFF;
+    --beige:#F5E6C8;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    direction: rtl;
+    background: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644") center/cover no-repeat;
+}
+
+/* طبقة شفافة */
+.overlay {
+    background: rgba(17,17,17,0.65);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* الصندوق */
+.box {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: var(--dark);
+}
+
+p {
+    color: #555;
+}
+
+/* مستويات */
+.levels {
+    display: grid;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.level {
+    padding: 12px;
+    border-radius: 10px;
+    background: #f5f5f5;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.level:hover {
+    background: var(--beige);
+    transform: scale(1.03);
+}
+
+/* زر */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: linear-gradient(to right, var(--blue), var(--sky));
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="box">
+
+        <h1>🚀 ابدأ رحلتك الآن</h1>
+        <p>اختر مستواك وابدأ تعلم الإنجليزية بسهولة</p>
+
+        <div class="levels">
+            <div class="level">🟢 مبتدئ</div>
+            <div class="level">🟡 متوسط</div>
+            <div class="level">🔴 متقدم</div>
+        </div>
+
+        <a href="a9.html" class="btn">ابدأ التعلم</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

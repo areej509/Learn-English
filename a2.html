@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      /* خلفية جميلة */
+      background: linear-gradient(-45deg, #0f172a, #1e293b, #0ea5e9, #38bdf8);
+      background-size: 400% 400%;
+      animation: bg 10s ease infinite;
+    }
+
+    @keyframes bg {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* صندوق تسجيل الدخول */
+    .login-box {
+      width: 340px;
+      padding: 35px;
+      border-radius: 18px;
+
+      /* زجاجي */
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+      text-align: center;
+      color: white;
+    }
+
+    .login-box h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+
+      border: none;
+      border-radius: 10px;
+      outline: none;
+
+      background: rgba(255,255,255,0.2);
+      color: white;
+    }
+
+    .login-box input::placeholder {
+      color: #e2e8f0;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+
+      border: none;
+      border-radius: 10px;
+
+      background: #0ea5e9;
+      color: white;
+      font-size: 16px;
+
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-box button:hover {
+      background: #38bdf8;
+      transform: scale(1.05);
+    }
+
+    .login-box p {
+      margin-top: 15px;
+      font-size: 12px;
+      opacity: 0.8;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="login-box">
+    <h2>تسجيل الدخول</h2>
+
+    <input type="text" placeholder="اسم المستخدم">
+    <input type="password" placeholder="كلمة المرور">
+
+    <button>دخول</button>
+
+    <p>مرحباً بك في منصتنا ✨</p>
+  </div>
+
+</body>
+</html>
